@@ -1,3 +1,4 @@
+//accidentally used main
 package edu.ucsd.spendingtracker.view.charts;
 
 import java.util.Map;
@@ -15,7 +16,7 @@ public class PieChartProvider implements IChartProvider {
         PieChart chart = new PieChart();
         chart.setLegendVisible(false);
         chart.setLabelsVisible(true);
-
+        
         // Add ALL categories explicitly (force small value for zeros)
         for (Category c : Category.values()) {
             double amount = data.getOrDefault(c, 0.0);
